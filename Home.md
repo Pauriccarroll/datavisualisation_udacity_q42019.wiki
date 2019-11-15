@@ -1,7 +1,9 @@
+
 # Welcome to the Data Visualisation Wiki
 
-Author: Pauric Carroll
-Source Data: Data Courses link [here](https://docs.google.com/document/d/1tnkqdz07jwFSULypaS--FfRaAdWLauRX_lqSR9m3jLI/edit#)
+* Author: Pauric Carroll
+* Source Data: Data Courses link [here](https://docs.google.com/document/d/1tnkqdz07jwFSULypaS--FfRaAdWLauRX_lqSR9m3jLI/edit#)
+* This section consists of all the lessons and projects you need to complete in order to receive your certificate.
 
 ## Overview of Content
 
