@@ -29,4 +29,6 @@ Project Steps:
 3. Include an executive summary that takes the team through the problem to be solved, the key takeaways, and your recommendation
 4. Call out hypothesized biases and limitations in the dataset and why they matter to a potential recommendation
 
+Link to data [here](https://www.kaggle.com/rounakbanik/the-movies-dataset#movies_metadata.csv)
+
 ### Define problem statement
