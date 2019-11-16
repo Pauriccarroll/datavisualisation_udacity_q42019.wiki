@@ -73,9 +73,9 @@ Before starting a project you need to spend a lot of time bringing specificity, 
 
 What goes into an effective data story:
 
-1. The Problem Statement: Clearly defined and scoped problem statement that matters to the business.
-2. An Effective Analysis: Structured, hypotheses driven analyses.
-3. The "So What" Statement: A synthesised, actionable recommendation.
+* The Problem Statement: Clearly defined and scoped problem statement that matters to the business.
+* An Effective Analysis: Structured, hypotheses driven analyses.
+* The "So What" Statement: A synthesised, actionable recommendation.
 
 An effective problem statement will:
 
@@ -85,5 +85,7 @@ An effective problem statement will:
 * Allow for structured, hypotheses driven analyses.
 * Have actionability by providing specific recommendations.
 
-**Note**: Often you will need to define the problem statement from a place of ambiguity. Once you have defined the problem you will need to spend time
+**Note**: Often you will need to define the problem statement from a place of ambiguity. Once you have defined the problem you will need to spend time explaining this to the management team. Here is an example of a clear problem statement:
+
+> What are the key demographic differentiators between the top 5% of players compared to the average player when considering overall rating?
 
