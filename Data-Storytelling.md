@@ -142,12 +142,12 @@ An outline of a presentation you plan in advance of making it. Typically it will
 *Limitation of the analysis: Call outs to the limtation and biases of the analysis. These can include data collection issues, data validation issues, unrepresentative sample, data processing issues.
 *Review of next steps.
 
-**Wine Ghost Deck**
+** Wine Ghost Deck**
 
-*Synthesis: The region the wine is from drives its quality score. Our recommendation is to have at least 1-2 wines from X region.
-*Overview of analysis: Price differences by quality score, regional differences by quality score, variety differences by quality score.
-*Analysis 1 - Price Differences:  Price distribution differences between Top 10% of quality wines.
-*Analysis 2 - Regional Differences: Regional distribution differences between 10% of quality wines.
-*Analysis 3 - Variety Differences: Variety distribution between 10% of quality wines.
-*Limitation 1: Not all wines are presented that are for purchase.
+* Synthesis: The region the wine is from drives its quality score. Our recommendation is to have at least 1-2 wines from X region.
+* Overview of analysis: Price differences by quality score, regional differences by quality score, variety differences by quality score.
+* Analysis 1 - Price Differences:  Price distribution differences between Top 10% of quality wines.
+* Analysis 2 - Regional Differences: Regional distribution differences between 10% of quality wines.
+* Analysis 3 - Variety Differences: Variety distribution between 10% of quality wines.
+* Limitation 1: Not all wines are presented that are for purchase.
 Limitation 2: Biasis in review objectivity. 
