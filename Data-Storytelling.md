@@ -49,4 +49,41 @@ Datasets: For this project, you’ll be working with a choice of datasets. The d
 Project specifications [here](https://review.udacity.com/#!/rubrics/2583/view)
 
 ## Content
-### Define problem statement
+### Define problem statement:
+
+> "The ability to take data—to be able to understand it, to process it, to extract value from it, to visualize it, to communicate it—that’s going to be a hugely important skill in the next decades." - Hal Varian
+
+**What is data storytelling?** The ability to combine narrative with data. More specifically it is the ability to extract and convey an actionable, insightful recommendation from a previously uninterpretable dataset.
+
+**Why is data storytelling important?** It becomes more clear to the user what is happening and can drive significant changes. It also incorporates interpretations, encompasses actionability and is often very persuasive.
+
+**What goes into an effective data story?** A problem statement that is well defined, actionable, in scope and important to the business.
+**Why is defining the problem statement important?** Allows you to understand whether this is important. 
+
+Problem statements need to be : 
+
+1. Well-scoped.
+2. Matter to the business.
+3. Actionable.
+4. Specific
+
+Before starting a project you need to spend a lot of time bringing specificity, alignment and scope to the project plan.
+
+![Data Storytelling: The Essentially Data Science Skill Everyone Needs to Know](https://thumbor.forbes.com/thumbor/1280x868/https%3A%2F%2Fblogs-images.forbes.com%2Fbrentdykes%2Ffiles%2F2016%2F03%2Fdata_story3_sq-e1468351021408.png)
+
+What goes into an effective data story:
+
+1. The Problem Statement: Clearly defined and scoped problem statement that matters to the business.
+2. An Effective Analysis: Structured, hypotheses driven analyses.
+3. The "So What" Statement: A synthesised, actionable recommendation.
+
+An effective problem statement will:
+
+* Be specific, measurable, and actionable.
+* Drive value to a business if solved.
+* Contain the scope to a specific timeline.
+* Allow for structured, hypotheses driven analyses.
+* Have actionability by providing specific recommendations.
+
+**Note**: Often you will need to define the problem statement from a place of ambiguity. Once you have defined the problem you will need to spend time
+
