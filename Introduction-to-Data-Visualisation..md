@@ -14,10 +14,10 @@
 
 * **Creating Visualisations in Tableau:** This lesson teaches you how to build data visualisations in Tableau using data hierarchies, filters, groups, sets and calculated fields as well as create map based visualisations in Tableau.
 
-## Content
-
-## Projects
-
 * **Telling Stories with Tableau**: In this final lesson you learn how to build interactive tableau dashboards and tell impactful stories using data.
 
 * **Project: Build a Data Visualisation Project**: In this project you will build interactive dashboards with Tableau and use them to discover and communicate insights from data.
+
+## Content
+
+## Projects
