@@ -22,7 +22,7 @@
 
 In this project, you will apply the skills you have learned in structuring a data story. You will be provided with a Movies Metadata CSV and will have the ability to define your own problem statement, the analyses you would conduct to solve the objective, and outline a set of potential solutions/actionable next steps for the target audience.
 
-Project Steps:
+**Project Steps**:
 
 1. Define the problem statement you find particularly compelling for an executive team
 2. Build out a ghost deck that conveys the analyses you’ll need to conduct to provide actionable insights to an executive team. (FYI: The ghost deck should be a comprehensive analysis; you are encouraged to include an issue tree up front or in the appendix to help the audience understand how you structured the problem)
@@ -30,5 +30,22 @@ Project Steps:
 4. Call out hypothesized biases and limitations in the dataset and why they matter to a potential recommendation
 
 Link to data [here](https://www.kaggle.com/rounakbanik/the-movies-dataset#movies_metadata.csv)
+Project specifications `[here](https://review.udacity.com/#!/rubrics/2580/view)`
+
+### Build a Data Story Midterm Project 
+
+Your role will be to develop a final presentation that is roughly ~10-15 slides and analyses that dig into potential limitations and biases of the dataset you’re working with.
+
+You will continue to use the same Movies Metadata CSV and conduct the EDA necessary to understand the dataset as a whole. The expected output will be to surface if the dataset is balanced, if there are anomalies in the dataset that affect the applicability of the recommendation, and the final presentation itself that will be used for a mock recommendation to a management team.
+
+Datasets: For this project, you’ll be working with a choice of datasets. The description above relies on the Metadata_Movies.csv.
+
+**Project Steps**:
+
+1. Conduct the analyses that you had written out in the Project 1
+2. Dig into potential limitations, biases, and data quality issues that affect the credibility of your recommendations and address why these biases affect your recommendation.
+3. Put together a final presentation that is ready to present to an executive team
+
+Project specifications [here](https://review.udacity.com/#!/rubrics/2583/view)
 
 ### Define problem statement
