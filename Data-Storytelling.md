@@ -71,13 +71,13 @@ Before starting a project you need to spend a lot of time bringing specificity, 
 
 ![Data Storytelling: The Essentially Data Science Skill Everyone Needs to Know](https://thumbor.forbes.com/thumbor/1280x868/https%3A%2F%2Fblogs-images.forbes.com%2Fbrentdykes%2Ffiles%2F2016%2F03%2Fdata_story3_sq-e1468351021408.png)
 
-What goes into an effective data story:
+**What goes into an effective data story:**
 
 * The Problem Statement: Clearly defined and scoped problem statement that matters to the business.
 * An Effective Analysis: Structured, hypotheses driven analyses.
 * The "So What" Statement: A synthesised, actionable recommendation.
 
-An effective problem statement will:
+**An effective problem statement will:**
 
 * Be specific, measurable, and actionable.
 * Drive value to a business if solved.
@@ -89,3 +89,65 @@ An effective problem statement will:
 
 > What are the key demographic differentiators between the top 5% of players compared to the average player when considering overall rating?
 
+### Issue Trees and Build a Ghost Deck
+
+In this section we will talk about how to structure a problem, how to develop issue trees, how to develop hypothesis driven work and the creating a ghost deck.
+
+**Issue Tree**: An issue tree is a customized framework used to analyze the root causes of problems in a case. During interviews you will be given case problems that you would need to solve on the spot. Use a graphical issue tree (or logic tree) method to break a complex problem down into its component parts. The benefit of the issue tree is that you can split the problem into subsections that are mutually exclusive. These can then be prioritised and then solved by an analyst.
+
+![Example of an issue tree in action](https://www.distilled.net/wp-content/uploads/2011/08/why-has-our-traffic-dropped.jpg)
+
+**Ghost Deck**: This is a skeleton deck that includes the following:
+
+* Executive Summary.
+* Overview of your analysis.
+* Blank Analysis Slides
+* Next Steps.
+
+**McKinsey Problem Solving**
+
+![The eight step problem solving method](https://image.slidesharecdn.com/problemsolvingfortm-130819064805-phpapp01/95/problem-solving-3-638.jpg?cb=1376895022)
+
+* Solve at the first meeting with a hypothesis: Utilise MECE, Being MECE in the context of problem-solving means separating your problem into distinct, non-overlapping issues while making sure that no issues relevant to your problem have been overlooked.
+* Intuition is as important as facts: Executives make major strategic decisions based as much on gut instinct as on fact-based analysis.
+*Do your research but don’t reinvent the wheel: Rely on the data sources available and which are close to hand.
+*Tell the story behind the data: Interweave your data with a narrative, set the scene, provide different characters, introduce conflict.
+*Prewire your key people: No one like to go into a meeting surprised about a situation. Discuss with the relevant stakeholders about what is happening. 
+*Start with the conclusion: Upfront tell your audiences what you would like them to be considering with an executive summary.
+*Hit singles: Make sure that what you focus on is a win. Find the area’s where you can knock it out of the park.
+*Respect your time: How much analysis does this situation actually require and or need in order to be successful.
+
+**Examples of an issue tree:** 
+
+Can I reduce monthly expenses by 20%:
+
+* Can I buy fewer things: Eating expenses, shopping expenses, Grocery Expenses, Entertainment Expenses.
+* Can I buy my current items for cheaper: Discounted, Alternatives.
+
+What drives the current market value for the Top 10% of Fifa Players:
+
+*Is it demographic traits that drives market value: Age, nationality, height, weight.
+*Is it evaluated skills that drive market value: Vision, positioning.
+*Is it performance by position that drives market value: RWB,LWB
+
+**What is a ghost deck**
+
+An outline of a presentation you plan in advance of making it. Typically it will include the following sections:
+
+*Synthesis: The problem and so what statement.
+*Overview of analysis: Clear flow from one thought to the next. With the headings read by themselves.
+*Analysis 1
+*Analysis 2.
+*Analysis 3.
+*Limitation of the analysis: Call outs to the limtation and biases of the analysis. These can include data collection issues, data validation issues, unrepresentative sample, data processing issues.
+*Review of next steps.
+
+**Wine Ghost Deck**
+
+*Synthesis: The region the wine is from drives its quality score. Our recommendation is to have at least 1-2 wines from X region.
+*Overview of analysis: Price differences by quality score, regional differences by quality score, variety differences by quality score.
+*Analysis 1 - Price Differences:  Price distribution differences between Top 10% of quality wines.
+*Analysis 2 - Regional Differences: Regional distribution differences between 10% of quality wines.
+*Analysis 3 - Variety Differences: Variety distribution between 10% of quality wines.
+*Limitation 1: Not all wines are presented that are for purchase.
+Limitation 2: Biasis in review objectivity.
