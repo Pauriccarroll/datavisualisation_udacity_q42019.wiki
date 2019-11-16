@@ -16,4 +16,17 @@
 * **Visualisations and Tying it Together**: This lesson ties everything together. It covers effective visualisation depending on the problem you are solving for and reviewing a data presentation end to end.
 * **Project**: Build a Data Story Final Project.
 
+## Projects
+
+### Build a Data Story Midterm Project
+
+In this project, you will apply the skills you have learned in structuring a data story. You will be provided with a Movies Metadata CSV and will have the ability to define your own problem statement, the analyses you would conduct to solve the objective, and outline a set of potential solutions/actionable next steps for the target audience.
+
+Project Steps:
+
+1. Define the problem statement you find particularly compelling for an executive team
+2. Build out a ghost deck that conveys the analyses you’ll need to conduct to provide actionable insights to an executive team. (FYI: The ghost deck should be a comprehensive analysis; you are encouraged to include an issue tree up front or in the appendix to help the audience understand how you structured the problem)
+3. Include an executive summary that takes the team through the problem to be solved, the key takeaways, and your recommendation
+4. Call out hypothesized biases and limitations in the dataset and why they matter to a potential recommendation
+
 ### Define problem statement
