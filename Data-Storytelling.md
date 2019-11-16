@@ -150,4 +150,4 @@ An outline of a presentation you plan in advance of making it. Typically it will
 *Analysis 2 - Regional Differences: Regional distribution differences between 10% of quality wines.
 *Analysis 3 - Variety Differences: Variety distribution between 10% of quality wines.
 *Limitation 1: Not all wines are presented that are for purchase.
-Limitation 2: Biasis in review objectivity.
+Limitation 2: Biasis in review objectivity. 
