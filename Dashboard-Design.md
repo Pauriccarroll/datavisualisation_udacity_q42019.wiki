@@ -2,4 +2,4 @@
 
 # Learning Objectives
 
-# Prrojects
+# Projects
