@@ -48,3 +48,16 @@
 * Animating & Narrative.
 * **Project**: Animate a Data Story Final Project.
 
+## Career Services:
+
+* Industry Research.
+* **Project**: Improve your Linkedin.
+* **Project**: Resume Review.
+
+## Capstone
+
+
+
+
+
+
