@@ -65,9 +65,37 @@ From a data perspective there are eight basic types of stories that are useful f
 
 **Key Takeaways**:
 
+* Each tile in a story is pulling information from a sheet. However each tile can have distinct filters in place which will not affect subsequent tiles.
+
+* If annotation happens at the sheet level, then this annotation will follow along the rest of the story. However if we annotate on a specify part of the story this will only display it’s self there.
+
+* In the top right we have story. We also have the layout tab. This allows us to change the navigator style. Maybe we want to show numbers or dots or even arrows.
+
+* In the top right we have story. We also have the layout tab. This allows us to change the navigator style. Maybe we want to show numbers or dots or even arrows.
 
 ### Animating Visualisations.
+
+**Summary of Concepts**: Students will use datasets for animating data and build out animation with Tableau Pages and get introduced to Flourish.
+
+* Animating Tableau utilising the pages shelf. One of the inspirations for this course was Hans Rosling.
+
+* Note when you utilise the pages shelf and create an animation, the play button will not appear in the Tableau Public sheet. 
+
+* Column is the x access, rows is the y axis.  By moving year to the pages self, we can see a significant change in the parameters. We can also animate this story and make it come to life for our audience.
+
+**Comparing Flourish to Tableau**
+
+Tableau and Flourish are two very powerful data storytelling tools that have similarities and differences. They can be seen used to complement each other rather than just to replace each other, and they each have their own areas of strength.
+
+Tableau Public allows users to connect to raw data and find interesting data stories. However, while it’s possible to create animations in the application, the “play” button does not appear in the browser after publishing*.
+Flourish is a data storytelling tool that’s best to use when you have formatted your data and you know what chart types to use in your data story. It has smooth animation and ability to add audio files for sharing data stories in the browser. Link to Flourish here.
+
+
+
+
+
 ### Animation and Narrative.
 ### Resources
 
 http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf
+https://app.flourish.studio/visualisation/922980/edit
