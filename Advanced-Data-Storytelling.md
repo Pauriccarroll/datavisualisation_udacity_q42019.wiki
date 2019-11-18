@@ -90,6 +90,8 @@ Tableau and Flourish are two very powerful data storytelling tools that have sim
 Tableau Public allows users to connect to raw data and find interesting data stories. However, while it’s possible to create animations in the application, the “play” button does not appear in the browser after publishing*.
 Flourish is a data storytelling tool that’s best to use when you have formatted your data and you know what chart types to use in your data story. It has smooth animation and ability to add audio files for sharing data stories in the browser. Link to Flourish here.
 
+Once you have created a visualisation in Flourish you will want to import data into this account. Once we have the data imported we will also want to select the right columns to visualise this data. What will represent the x axis, the y axis, how will we add information via the color, size and name. 
+**Note**: To speed it up or slow it down, go to the Time Slider area of the formatting pane on the right and play with the “Time between steps when playing” control.
 
 
 
@@ -97,5 +99,8 @@ Flourish is a data storytelling tool that’s best to use when you have formatte
 ### Animation and Narrative.
 ### Resources
 
-http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf
-https://app.flourish.studio/visualisation/922980/edit
+Article on Data Visualisation http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf
+Link to Flourish: https://app.flourish.studio/visualisation/922980/edit
+https://blog.revolutionanalytics.com/2017/05/tweenr.html
+Google Gif Maker: https://datagifmaker.withgoogle.com/
+Blog Post on Google Gif Maker: https://blog.google/outreach-initiatives/google-news-initiative/make-your-own-data-gifs-our-new-too/
