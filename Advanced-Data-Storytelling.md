@@ -32,6 +32,42 @@
 ## Content
 
 ### Eight Data Stories.
+
+The following represent the eight key data stories:
+
+1. **Change over time**: Shows how data changes over time, considering the past, the present and even potentially forecasting future trends. Examples include: Fluctuation in employment overtime, movement and swings in a particular stock valuation
+
+2. **Hierarchy drill down:** Commonly includes hierarchical attributes - categorical elements grouped together below other elements. Examples: Business units, departments and teams. Often times we wish to compare the performance at different levels of the hierarchy.
+
+3. **Zoom In / Out** : Start by identifying any geographic data fields like latitude/longitude, county or zip code, and create maps that show the most critical and salient measures in your data. Consider mapping circles or shapes of records, and sizing them by the number of records, or by other important fields like the amount of sales, or crime. Then, add color to these shapes associated with your most important categorical fields to see if any patterns exist. Next, try looking at the data at different levels of zoom. Start at the macro level and gradually zoom in to different zones or regions of interest. Do you see anything interesting or different? Go all the way down to the most granular level of zoom in your data. It could even be a single neighborhood or street corner. Does anything pop out at you? If so, you could be well on your way to telling a great data story with zoom!
+
+4. **Contrasting Values**: Start with the most important measures in your data - the ones that have the biggest impact on your business, organization or community, whatever the environment. Next, rank these measures from most to least, or highest to lowest. A simple descending or ascending bar chart will do, but you might also want to consider creating a map and filtering to the most extreme values on both ends - high and low. Consider ranking individual records themselves, such as sales transactions, or you might want to aggregate them into important or meaningful categories, like product categories. Now, ask yourself what each of the items at the top and bottom of the rank ordered list have in common. Maybe all of the most profitable customers are in a certain industry, while the least profitable ones are in another. Or maybe all of the high crime areas are in a certain spot on the map, while the low crime areas are more scattered. If there’s a compelling narrative there, you might want to choose Contrasts as your dominant story type.
+
+5. **Intersections**: This type of story, by definition, is one that involves a timeline, or perhaps an animated bar chart or scatterplot. The emphasis is on the cross-over point - when does it happen, which item or group leap-frogs over which other item or group, and why do you think this is happening? In its simplest form, the intersections data story is a timeline with lines that cross each other, or intersect, one or multiple times. Start by creating an x-axis out of your date/time variable, like sales order date, and then using a critical measure like sales or profit to create the y-axis. Use lines as your marks, and create groups by adding interesting and meaningful dimensions to detail or color. Do you see any cross-over points? If so, where, and why? Go down this road, and your intersections story type might start to take shape!
+
+6. Different Factors.
+7. **Outliers**: It can be fairly easy to spot outliers in a data set you’re exploring, because by definition outliers stick out like a sore thumb. It’s virtually impossible to spot them by glancing at even small tables, but there’s no easier way to uncover them than by creating charts and graphs and looking at the fringe cases. Some useful chart types for finding outliers: Simple timelines can reveal huge spikes in single variables Scatter Plots let you see how combinations of two variables can be dramatically different for specific elements Statistical charts like histograms or box-and-whisker plots can make it easy to see odd occurrences Visualize away, and ask yourself - which element or group in my data is quite different than its neighbors or peers? **Examples**: Athletes with abnormal abilities, celebs with phenomal wealth or influence, companies that have grown at a rapid rate.
+
+8. Correlations: By definition, correlations are ways that one variable is related to another in a given data set. So to find whether you data set contains an interesting correlation, there’s no better tool than a scatter plot to show you the way. Start by creating scatterplots of your most important quantitative measures, and group the data in different ways to see if a shape emerges. Consider coloring the shapes by different categorical variables, or filtering, in order to find out if you see any interesting grouping effects in the data. Add regression lines to the points, and see whether the pattern is statistically significant (p-value), and whether the change in one variable explains the change in the other variable to a large extent or not. (R^2).**Examples**: Could high unemployment be related to inflations etc.
+
+
+Although data visualisation often evokes comparisons to storytelling, the relationship between the tow is rarely clear articulated.`
+
+A data story is a sequence of facts in visual form that together makes a cohesive narrative.
+
+From a data perspective there are eight basic types of stories that are useful for convey information with stories. There stories appear again and again in newspaper articles, quarterly business reviews and articles on scientific research
+
+**EDA ( Exploratory Data Analysis):** This is where you add a stage to you data analysis to determine if any of these stories are present and if so which of these stories has purpose or merit in your analysis. Is there a change over time story, a comparison story
+
 ### Creating Stories in Tableau.
+
+**Overview**: Creating a story in tableau, creating a new story, adding sheets to a story, Annotating story points, adding dashboards to Stories.
+
+**Key Takeaways**:
+
+
 ### Animating Visualisations.
 ### Animation and Narrative.
+### Resources
+
+http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf
