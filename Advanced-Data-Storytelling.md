@@ -1,11 +1,11 @@
 ## Overview
 
-* Eight Data Stories: Students will learn about sequential data stories, and how eight different story types can be used to find and tell interesting data stories.
-* Creating Stories in Tableau: Students will learn how to tell interactive stories in Tableau. They will learn how to add Hans Rosling Bubble Chart to Tableau and how to create a Tableau Storypoint Workbook
-* Project: Animate a Data Story Midterm: In this section students will apply the skills they have acquired in this advanced data storytelling course to use the World Bank Indicators data file to create an interactive Tableau Story.
-* Animating Visualisations: Students will use datasets for animating data and building out animations with Tableau pages and get introduced to Flourish.
-* Animation and Narrative: Students will learn how to add audio and narrative to their data stories using Flourish, including setting up files, charts, animations and audio files to create interactive stories.
-* Project: Animate a Data Story Final Project: In this lessons students will create an animated data story and add in an audio track to create a narrated flourish story they can add to their own portfolio.
+* **Eight Data Stories**: Students will learn about sequential data stories, and how eight different story types can be used to find and tell interesting data stories.
+* **Creating Stories in Tableau**: Students will learn how to tell interactive stories in Tableau. They will learn how to add Hans Rosling Bubble Chart to Tableau and how to create a Tableau Storypoint Workbook
+* **Project: Animate a Data Story Midterm**: In this section students will apply the skills they have acquired in this advanced data storytelling course to use the World Bank Indicators data file to create an interactive Tableau Story.
+* **Animating Visualisations**: Students will use datasets for animating data and building out animations with Tableau pages and get introduced to Flourish.
+* **Animation and Narrative**: Students will learn how to add audio and narrative to their data stories using Flourish, including setting up files, charts, animations and audio files to create interactive stories.
+* **Project: Animate a Data Story Final Project**: In this lessons students will create an animated data story and add in an audio track to create a narrated flourish story they can add to their own portfolio.
 
 ## Learning Objectives
 
