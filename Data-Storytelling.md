@@ -153,3 +153,69 @@ An outline of a presentation you plan in advance of making it. Typically it will
 Limitation 2: Biasis in review objectivity. 
 
 ### Limitations & Biasis: 
+
+In this section we will carry discuss the following topics; overview of biases, biases in data collection, commonly asked questions and dealing with missingness.
+
+## Overview of biases:
+
+**Biased Data**: Your data is flawed. It is often not representative of the population you trying to speak about. You need to understand whether these biasis are coming from;
+
+*Data Collection: Selection biases, Response Bias, Missing Variables, Survivorship Bias.
+*Data Analysis: Outliers, Distribution Understanding, Missingness.
+*Processing Steps: Confirmation biases, overfitting/underfitting, confounding variables.
+
+### Data Collection Biases
+
+Selection Bias: Non response bias can come to play here. Basing important business decisions on reasearrch conducted using non-representative reposendents is potential disastrous.
+Voluntary Bias: Random sampling can provide strong protect against voluntary respond biasi.
+Under coverage: When members of the population are under represented.
+Response Bias: In the form of leading question but also the social desirability of certain questions.
+Missing Variables: Features that are not included as part of data collection that affect the analysis and the final recommendations.
+Survivorship Bias: Brands that exist in collection today but their churn indicates implcications on the analysis and interpretation.
+
+**Examples of Selection Bias:**
+
+**Non-response: **Asking a survey group their salaries as part of a feature dataset / asking a group of older residents to take a five minute survey via a smartphone as part of a fe3ature dataset
+**Voluntary:** Polling a college group about their political perferences as a feature set to present the larger populations option.
+**Under-coverage**: Phoning business people to ask about their financial growth and primarily getting responses from companies that are growing. Running polls in urban areas as part of a feature dataset.
+
+**Examples of Response Biasis:
+
+**Leading questions**:Prompt the respondent to answer in a certain way. If you ask peope if they have a problem with your boss. Do you think the transit is rubbish.
+**Social desirability**: Say with salaries , you want to be shown to be earning loads
+**Missing Variables**:
+**Survivorship Biasis**:Only focusing on the merits of the companies that have been excluded. Amazon excludes data of products which are no longer online. They spend a significant amount of time scraping data. You can deal with this by assuring confidentiallity and anonymity
+
+Checklist to avoid data collection biasis:
+
+* What business problem are we trying to solve by collecting this data?
+* What schema will you organise the data into?
+* Collect a sample of that data. Then audit the data.
+* Scale collection as we understanf the biases of the data.
+
+### Biases in Data Collection
+
+1. Outliers : Identify the outliers. How do outliers impact your results.
+2. Distribution: What is the distribution across all variables. How does your understanding of the distribution impact your results.
+3. Missingness: How much missingness is in your dataset? How does your understanding of the missingness impact your results.
+
+**Outlier**: An extreme data value. You can calculate it by calculating the interquartile range. Subtracting the Q3-Q1 creating the interquartile range. There are more advanced ways of calculating outliers including generalized ESD test, Grubbs Test, Dixon’s Test, Modified Thompson Tau Test, Perce’s Criterion. Example: Person age is 120
+
+**Distribution**:  A set of distribution summaries across each of the variables. Summary statistics (median and medium stages). Visualisation. Product Reviews: 
+
+**Missingness**
+
+**Missing Completely at Random: The propensity for data to be missing is complete at random eg when data is missing for respondents which was lost in the mail.
+**Missing at Randon: The propensity for a data point to be missing does have a pattern and is related to another variable eg political opinion polls and the refusal to answer questions.
+**Missing not at random: The propensity for data point to be missing related to the values in the data itself eg data is missing on IQ and only the people with low IQ have missing observations for this type. of data
+
+Strategies to address missingness:
+
+- Deletion methods: Listwise deletions, pairwise deletion.
+- Single input methods: Mean / Mode distribution, single regression.
+- Model based.
+
+**Listwise deletion **is a method of handling missing data, In this method, entire values are completely deleted and the entire record is excluded from analysis if any single record is excluded. In this model we assume the data is MCAR. It is relatively simple to implement. Disavantage: Reduced statistical power, does use all available data and estimates maybe bniases if data not MCAR.
+
+
+### Visualisations and Tying it Together:
