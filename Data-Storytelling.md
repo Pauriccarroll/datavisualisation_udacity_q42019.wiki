@@ -215,7 +215,23 @@ Strategies to address missingness:
 - Single input methods: Mean / Mode distribution, single regression.
 - Model based.
 
-**Listwise deletion **is a method of handling missing data, In this method, entire values are completely deleted and the entire record is excluded from analysis if any single record is excluded. In this model we assume the data is MCAR. It is relatively simple to implement. Disavantage: Reduced statistical power, does use all available data and estimates maybe bniases if data not MCAR.
+**Listwise deletion**is a method of handling missing data, In this method, entire values are completely deleted and the entire record is excluded from analysis if any single record is excluded. In this model we assume the data is MCAR. It is relatively simple to implement. Disadvantage: Reduced statistical power, does use all available data and estimates maybe biases if data not MCAR.
 
+**Mean/Mode Substitution**: Replace missing values with sample mean or mode. Run analyses as if all complete cases. Advantage: Can use all complete case examples. Disadvantage is that it reduces variability and weakens covariance / correlation estimates in the data.
+
+**Pairwise Deletion**: You choose to analyse with all cases in which the variable of interst are present. In this situation we are assuming the data is MCAR. The advantage is that it keeps as many cases as possible for each analysis. Uses all information as possible for each analysis. Disadvantage is that we can compare analysis as samples are different each time.
+
+### Biases in Data Insights:
+
+**Confirmation Bias: Tendency to interept an analysis based on our own belief. Confirmation bias can unintentionally occur with the inclusion of domain experts. They often times influence the collection process, the processing and insight generation to an extent that confirms their own heuristics.
+
+**Overfitting Vs Under-fitting: Fitting a regression line without paying attention to the nuances of the data itself.
+
+**Confounding Variables: Tendency to draw an inaccurate insight due to the absence of a feature that is more relevant to the analysis. The effect of confounding variables is an analysis occurs when the missing variable is a biasis that has been introduced in the data collection stage.
 
 ### Visualisations and Tying it Together:
+
+In this section we will take about the relationships, concepts, temporal distribution, metrics oputputs, data normalisation. 
+
+
+Page 102
