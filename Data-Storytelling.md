@@ -231,7 +231,75 @@ Strategies to address missingness:
 
 ### Visualisations and Tying it Together:
 
-In this section we will take about the relationships, concepts, temporal distribution, metrics oputputs, data normalisation. 
+In this section we will take about the relationships, concepts, temporal distribution, metrics oputputs, data normalisation.  The main takeaways are:
+
+*Define your problem statement.
+*Build a Ghost Deck.
+*Outline the limitation and biases in the data.
+*Deliver the data presentation.
+
+Data is not intimidating and is infused with meaning via narrative. The above addresses why: defining a problem statement up front matter so much? Why does building out an issue tree with structured hypothesis help you save time and stay focused? Why does a ghost deck help you think ahead on what your analysis will look and feel like? What are effective visualizations based on varying problem statements? And how does it all look together?
+
+**Visualisations**
+
+**Relationship**: When you problem statement requires understanding the relationship between 1+ features. examples include correlation plots and regressions.
+**Comparison**: When your problem statement requires the comparision of two data features or cohorts. The example here would be box plots.
+**Temporal**: When your problem statement requires understanding changes to 1+ features across time. Examples include time plots.
+**Distribution**: When enabling your problem statement requires understanding the biases in your data. Examples include mean, mode and averages. We can also leverrage geo maps.
+**Metric Outputs**: When showcasing the results to your problem statement eg experimentation, prediction, performance, metric etc).
+
+Charts are useful in showing how our predictions compare to the actual data. Distributions allow you to compare quantities. Relationships explore how two variables relate to each other - whether both increase or whether one increases while the other decreases. The comparison of cohorts allows us to draw the comparison between the different audiences.
+
+**Use Cases:
+
+When both your variables are numeric utilise Pearson correlation or regressions.
+When both your variables are categorical leverage chi-square test or any non-parametric test.
+When one variable is Categorical variable and the other has a numerical variable; ANOVA test is a good choice.
+
+**Comparison:** When your problem statement requires the comparison between two cohorts eg what are the demographic differences between the top 10% of Fifa players by market value and the remaining 90% of players. One of the most powerful ways to understand comparisons is utilising a box plot and can be read in many ways. Centre will tell if on average the cohorts are similar. Spread will tell you if they vary differently. Shape (symmetry, skewness) will indicate any asymmetry and it will also highligh missing pata / outliers.
+
+![Box Plot](https://miro.medium.com/max/18000/1*2c21SkzJMf3frPXPAR_gZA.png)
+
+**Temporal:** When your problem statements requires an understanding of change of 1+features across time. Eg how have the number of small brands changed in the past ten years compared to larger CPG strategics.
+
+**Distribution**: When your problem statement requires understanding the biases in your data eg why has crime in NYC neighbourhoods decreased by 10% in the past 5 years. You can leverage R to create richer bubble visualisation for your user.
+
+**Reminder: Build out an Issue Tree **
+
+What drives the current market value of the Top 10% of Fifa Platers?
+- Is it demographically driven.
+- Is it evaluated skills that drive market value.
+- Is it performance by position that drives market value.
+
+### Communicating Visualisations:
+
+Strong communications of visualisations have the following trats:
+
+- Starts with the 'so what'.
+- Review the hypothesis to the 'so what', if necessary.
+
+**Reminder**
+
+An end to end data presentation includes:
+
+* A synthesis with a recommendation.
+* A overview of the analysis.
+* Key analysis that supports the recommendation.
+* An overview of the biases that matter to and affect the recommendation.
+* A set of proposed next steps.
+
+### Ghost Deck
+
+**Executive Summary**
+
+The key differentiators of the Top 10% of Fifa players based on market value from the remaining 90% of pplayers are, in order of significanceL:
+
+1. The potential of the player.
+2. The position on field of the player.
+- Strikers and right midfield are more often in the Top 10% of . rated players.
+3. The age of the player
+- Top rated players are significantly younger that the rest of the player populations.
+4. And the ability for the player to react and stay composed.
 
 
-Page 102
+
