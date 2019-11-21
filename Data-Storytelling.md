@@ -250,7 +250,7 @@ Data is not intimidating and is infused with meaning via narrative. The above ad
 
 Charts are useful in showing how our predictions compare to the actual data. Distributions allow you to compare quantities. Relationships explore how two variables relate to each other - whether both increase or whether one increases while the other decreases. The comparison of cohorts allows us to draw the comparison between the different audiences.
 
-**Use Cases:
+**Use Cases**:
 
 When both your variables are numeric utilise Pearson correlation or regressions.
 When both your variables are categorical leverage chi-square test or any non-parametric test.
@@ -264,7 +264,7 @@ When one variable is Categorical variable and the other has a numerical variable
 
 **Distribution**: When your problem statement requires understanding the biases in your data eg why has crime in NYC neighbourhoods decreased by 10% in the past 5 years. You can leverage R to create richer bubble visualisation for your user.
 
-**Reminder: Build out an Issue Tree **
+**Reminder**: Build out an Issue Tree **
 
 What drives the current market value of the Top 10% of Fifa Platers?
 - Is it demographically driven.
